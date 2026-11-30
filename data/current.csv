@@ -455,22 +455,24 @@ Pulled,Restaurant,Park,Item,Category,MealPeriods,Description,Price,Source
 2026-11-30,Royal Street Veranda,Disneyland Park,Hot Cocoa,Beverages,Lunch And Dinner,,5.49,disneyland/royal-street-veranda
 2026-11-30,Royal Street Veranda,Disneyland Park,Coffee - Regular,Beverages,Lunch And Dinner,,5.49,disneyland/royal-street-veranda
 2026-11-30,Royal Street Veranda,Disneyland Park,Coffee - Decaffeinated,Beverages,Lunch And Dinner,,5.49,disneyland/royal-street-veranda
-2026-11-30,Mint Julep Bar,Disneyland Park,Enchanted Holiday Cocoa Dip,Seasonal Offerings,Snack,Whipped Cocoa Peppermint Dip,1.39,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Holiday Travel Tumbler,Seasonal Offerings,Snack,"Includes choice of Fountain Beverage at time of purchase. Limit ten (10) per person, per transaction. No discounts apply.",14.99,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Holiday Ornament Glow Cube,Seasonal Offerings,Snack,"Includes choice of Fountain Beverage at time of purchase. Limit Two (2) per person, per transaction. No discounts apply.",12.99,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Oogie Boogie Moon Glow Cube,Seasonal Offerings,Snack,"Includes choice of Fountain Beverage at time of purchase. Limit Two (2) per person, per transaction. No discounts apply.",11.69,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Mickey-shaped Beignets - 3 Pack,Beignets,Snack,topped with Powdered Sugar,7.49,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Mickey-shaped Beignets - 6 Pack,Beignets,Snack,topped with Powdered Sugar,11.49,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,New Orleans Mint Julep,Beverages,Snack,a refreshing Mint Drink with a hint of Lime flavor,7.49,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,DASANI® Bottled Water,Beverages,Snack,,4.79,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Coffee - Regular,Beverages,Snack,,5.49,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Coffee - Decaffeinated,Beverages,Snack,,5.49,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Hot Tea,Beverages,Snack,,5.49,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Hot Cocoa,Beverages,Snack,,5.49,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Assorted Fountain Beverages - Regular,Beverages,Snack,assorted Coca-Cola® offerings,4.99,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Assorted Fountain Beverages - Large,Beverages,Snack,assorted Coca-Cola® offerings,5.69,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Minute Maid® Apple Juice,Beverages,Snack,,3.49,disneyland/mint-julep-bar
-2026-11-30,Mint Julep Bar,Disneyland Park,Lowfat Milk,Beverages,Snack,,3.49,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Enchanted Holiday Cocoa Dip,Seasonal Offerings,Breakfast; Snack,Whipped Cocoa Peppermint Dip,1.39,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Holiday Travel Tumbler,Seasonal Offerings,Breakfast; Snack,"Includes choice of Fountain Beverage at time of purchase. Limit ten (10) per person, per transaction. No discounts apply.",14.99,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Holiday Ornament Glow Cube,Seasonal Offerings,Breakfast; Snack,"Includes choice of Fountain Beverage at time of purchase. Limit Two (2) per person, per transaction. No discounts apply.",12.99,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Oogie Boogie Moon Glow Cube,Seasonal Offerings,Breakfast; Snack,"Includes choice of Fountain Beverage at time of purchase. Limit Two (2) per person, per transaction. No discounts apply.",11.69,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Joffrey's Coffee™ Nitro Cold Brew,Seasonal Beverages,Breakfast,Nitro Joffrey’s Coffee™ Cold Brew Beignet-flavored,7.99,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Cold Brew,Seasonal Beverages,Breakfast,Nitro Joffrey’s Coffee™ Cold Brew Beignet-flavored,7.49,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Mickey-shaped Beignets - 3 Pack,Beignets,Breakfast; Snack,topped with Powdered Sugar,7.49,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Mickey-shaped Beignets - 6 Pack,Beignets,Breakfast; Snack,topped with Powdered Sugar,11.49,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,New Orleans Mint Julep,Beverages,Breakfast; Snack,a refreshing Mint Drink with a hint of Lime flavor,7.49,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,DASANI® Bottled Water,Beverages,Breakfast; Snack,,4.79,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Coffee - Regular,Beverages,Breakfast; Snack,,5.49,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Coffee - Decaffeinated,Beverages,Breakfast; Snack,,5.49,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Hot Tea,Beverages,Breakfast; Snack,,5.49,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Hot Cocoa,Beverages,Breakfast; Snack,,5.49,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Assorted Fountain Beverages - Regular,Beverages,Breakfast; Snack,assorted Coca-Cola® offerings,4.99,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Assorted Fountain Beverages - Large,Beverages,Breakfast; Snack,assorted Coca-Cola® offerings,5.69,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Minute Maid® Apple Juice,Beverages,Breakfast; Snack,,3.49,disneyland/mint-julep-bar
+2026-11-30,Mint Julep Bar,Disneyland Park,Lowfat Milk,Beverages,Breakfast; Snack,,3.49,disneyland/mint-julep-bar
 2026-11-30,Harbour Galley,Disneyland Park,Gingerbread Cookies - 6 pack,Seasonal Offerings,Lunch And Dinner,Fresh-baked Gingerbread Cookies. Available While Supplies Last,8.49,disneyland/harbour-galley
 2026-11-30,Harbour Galley,Disneyland Park,Gingerbread Cookies - 13 pack,Seasonal Offerings,Lunch And Dinner,Fresh-baked Gingerbread Cookies. Available While Supplies Last,14.49,disneyland/harbour-galley
 2026-11-30,Harbour Galley,Disneyland Park,Holiday Royal Icing Dipping Sauce,Seasonal Offerings,Lunch And Dinner,,1.39,disneyland/harbour-galley
